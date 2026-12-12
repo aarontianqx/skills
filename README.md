@@ -18,7 +18,7 @@ A skill may also carry `references/` (docs loaded on demand), `scripts/`, or `as
 | Skill | What it's for |
 |-------|---------------|
 | [`agent-skill-design`](agent-skill-design/SKILL.md) | Designing skills for AI agents, including domain guidance, workflows, references, tools, and optional companion CLIs with stable agent-facing contracts. |
-| [`doc-writing`](doc-writing/SKILL.md) | Writing substantive review and decision documents (technical proposals, architecture docs, product proposals, evaluation reports, postmortems) anchored on the reader's decision, with strict boundary discipline and zero boilerplate. |
+| [`doc-writing`](doc-writing/SKILL.md) | Writing substantive documents (technical proposals, architecture docs, product proposals, evaluation reports, postmortems, and how-to guides/SOPs) anchored on the reader's goal, with strict boundary discipline and zero boilerplate. |
 | [`imagegen`](imagegen/SKILL.md) | Generating or editing raster images via the OpenAI Image API (official or any OpenAI-compatible relay/proxy endpoint) — a vendor-neutral port of the Codex `imagegen` skill with explicit endpoint/key configuration. |
 | [`i-have-adhd`](i-have-adhd/SKILL.md) | Shaping output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents. Vendored from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT, see `i-have-adhd/LICENSE.txt`). |
 
